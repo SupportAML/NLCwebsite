@@ -1,3 +1,135 @@
 {
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/anoxic-hypoxic-brain-injury-malpractice-litigation-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/post-cardiac-arrest-neuroprognostication-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/attorney-guide-neurology-ime",
+      "destination": "https://www.apexmedlaw.com/blog/independent-medical-examination-ime-attorney-guide",
+      "permanent": false
+    },
+    {
+      "source": "/blog/brain-tumor-delayed-diagnosis-malpractice-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/delayed-brain-tumor-diagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/cauda-equina-syndrome-delayed-diagnosis-malpractice",
+      "destination": "https://www.apexmedlaw.com/blog/cauda-equina-syndrome-delayed-diagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/cervical-myelopathy-delayed-diagnosis-surgical-standard-of-care-malpractice",
+      "destination": "https://www.apexmedlaw.com/divisions/spine-surgery",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crps-rsd-personal-injury-workers-compensation-litigation-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/crps-complex-regional-pain-syndrome-malpractice-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/daubert-challenges-neurology-expert-witnesses",
+      "destination": "https://www.apexmedlaw.com/blog/daubert-challenge-medical-expert-witness-selection",
+      "permanent": false
+    },
+    {
+      "source": "/blog/epilepsy-misdiagnosis-neurology-expert-witness",
+      "destination": "https://www.apexmedlaw.com/divisions/epilepsy",
+      "permanent": false
+    },
+    {
+      "source": "/blog/expert-witness-qualification-standards",
+      "destination": "https://www.apexmedlaw.com/blog/same-specialty-expert-witness-requirements",
+      "permanent": false
+    },
+    {
+      "source": "/blog/guillain-barre-syndrome-misdiagnosis-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/guillain-barre-syndrome-delayed-diagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/hydrocephalus-delayed-diagnosis-malpractice-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/divisions/neurosurgery",
+      "permanent": false
+    },
+    {
+      "source": "/blog/meningitis-encephalitis-delayed-diagnosis-malpractice",
+      "destination": "https://www.apexmedlaw.com/blog/delayed-meningitis-diagnosis-neurology-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/mild-tbi-cases-neurology-expert-witness",
+      "destination": "https://www.apexmedlaw.com/blog/tbi-litigation-neurology-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/multiple-sclerosis-misdiagnosis-malpractice-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/multiple-sclerosis-misdiagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/myasthenia-gravis-misdiagnosis-treatment-failure-malpractice-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/myasthenic-crisis-misdiagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/neurodegenerative-disease-misdiagnosis-malpractice",
+      "destination": "https://www.apexmedlaw.com/divisions/neurology",
+      "permanent": false
+    },
+    {
+      "source": "/blog/neuroimaging-tbi-litigation",
+      "destination": "https://www.apexmedlaw.com/blog/tbi-litigation-neurology-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/neurotoxic-exposure-litigation-neurology-expert",
+      "destination": "https://www.apexmedlaw.com/divisions/neurology",
+      "permanent": false
+    },
+    {
+      "source": "/blog/pediatric-neurology-birth-injury-malpractice-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/hypoxic-ischemic-encephalopathy-hie-birth-injury-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/peripheral-neuropathy-litigation-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/divisions/neuromuscular-medicine",
+      "permanent": false
+    },
+    {
+      "source": "/blog/spinal-cord-injury-malpractice-neurology-expert-witness",
+      "destination": "https://www.apexmedlaw.com/divisions/spinal-cord-injury",
+      "permanent": false
+    },
+    {
+      "source": "/blog/stroke-misdiagnosis-attorneys-2026",
+      "destination": "https://www.apexmedlaw.com/blog/stroke-misdiagnosis-failure-to-treat-neurology-expert",
+      "permanent": false
+    },
+    {
+      "source": "/blog/subarachnoid-hemorrhage-sentinel-headache-delayed-diagnosis-malpractice",
+      "destination": "https://www.apexmedlaw.com/blog/subarachnoid-hemorrhage-misdiagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog/vertebral-artery-dissection-cervical-manipulation-litigation-attorney-guide",
+      "destination": "https://www.apexmedlaw.com/blog/cervical-artery-dissection-misdiagnosis-expert-witness",
+      "permanent": false
+    },
+    {
+      "source": "/blog",
+      "destination": "https://www.apexmedlaw.com/blog",
+      "permanent": false
+    },
+    {
+      "source": "/((?!api/|.*\\.(?:png|jpg|jpeg|svg|webp|gif|ico|pdf|txt|xml)$).*)",
+      "destination": "https://www.apexmedlaw.com/",
+      "permanent": false
+    }
+  ]
 }
