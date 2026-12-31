@@ -127,7 +127,7 @@
       "permanent": true
     },
     {
-      "source": "/((?!api/|.*\\.(?:png|jpg|jpeg|svg|webp|gif|ico|pdf|txt|xml)$).*)",
+      "source": "/((?!api/|google1ffea95bfd673de9\\.html$|.*\\.(?:png|jpg|jpeg|svg|webp|gif|ico|pdf|txt|xml)$).*)",
       "destination": "https://www.apexmedlaw.com/",
       "permanent": true
     }
